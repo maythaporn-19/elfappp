@@ -44,6 +44,7 @@
             removeUserBtn = new Button();
             searchUserBtn = new Button();
             showalluserBtn = new Button();
+            textBox1 = new TextBox();
             ((System.ComponentModel.ISupportInitialize)userdataGridv).BeginInit();
             SuspendLayout();
             // 
@@ -192,11 +193,19 @@
             showalluserBtn.UseVisualStyleBackColor = true;
             showalluserBtn.Click += showalluserBtn_Click;
             // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(184, 12);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(162, 23);
+            textBox1.TabIndex = 16;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(762, 450);
+            Controls.Add(textBox1);
             Controls.Add(showalluserBtn);
             Controls.Add(searchUserBtn);
             Controls.Add(removeUserBtn);
@@ -239,5 +248,6 @@
         private Button removeUserBtn;
         private Button searchUserBtn;
         private Button showalluserBtn;
+        private TextBox textBox1;
     }
 }
